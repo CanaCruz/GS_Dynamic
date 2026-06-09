@@ -1,5 +1,6 @@
 # Global Solution 2026 — Monitoramento de Riscos Ambientais
-**Tema:** Economia Espacial — Dynamic Programming  
+**Diciplina:** Dynamic Programming
+**Tema:** Economia Espacial 
 **Abordagem:** Força Bruta (baseline) e Dijkstra (solução eficiente) para rotas de atendimento em emergências ambientais.
 
 ---

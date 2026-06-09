@@ -1,5 +1,4 @@
 # Global Solution 2026 — Monitoramento de Riscos Ambientais
-**FIAP | Disciplina: Estruturas de Dados e Algoritmos | 1º Semestre de 2026**  
 **Tema:** Economia Espacial — Dynamic Programming  
 **Abordagem:** Força Bruta (baseline) e Dijkstra (solução eficiente) para rotas de atendimento em emergências ambientais.
 

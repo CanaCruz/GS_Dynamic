@@ -76,15 +76,15 @@ GS_Dynamic/
 
 ## Instalação e Execução
 
-### 1. Pré-requisitos
+### 1. Pré-requisitos:
 - Python 3.10+
 
-### 2. Instalar dependências
+### 2. Instalar dependências:
 ```bash
 pip install -r requirements.txt
 ```
 
-### 3. Executar os módulos
+### 3. Executar os módulos:
 
 **Estruturas de dados (BST + Grafo):**
 ```bash

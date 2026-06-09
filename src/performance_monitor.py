@@ -165,7 +165,7 @@ def salvar_resultados(resultados: dict, caminho_saida: str) -> None:
     os.makedirs(os.path.dirname(caminho_saida), exist_ok=True)
     with open(caminho_saida, "w", encoding="utf-8") as f:
         json.dump(resultados, f, ensure_ascii=False, indent=2)
-    print(f"\nResultados salvos em: {caminho_saida}")
+    print(f"\nOs resultados são salvos em: {caminho_saida}")
 
 
 def imprimir_tabela(resultados: Dict[str, List[dict]]) -> None:

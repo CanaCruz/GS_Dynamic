@@ -55,10 +55,10 @@ class Node:
 
 class BinarySearchTree:
     """
-    Árvore Binária de Busca implementada do zero.
+    A Árvore Binária de Busca implementada do zero.
     Propriedade BST: r_esquerda < r_pai < r_direita
 
-    Operações:
+    Operações existentes:
         inserir(vertice)        — O(h), h = altura
         buscar(r_min, r_max)    — O(h + k), k = resultados
         percurso_in_order()     — O(n)
@@ -70,9 +70,9 @@ class BinarySearchTree:
         self.raiz: Optional[Node] = None
         self._tamanho: int = 0
 
-    # ------------------------------------------------------------------
+    # ------------------------------------------------------------------ - 
     # inserir
-    # ------------------------------------------------------------------
+    # ------------------------------------------------------------------ - 
     def inserir(self, vertice: tuple) -> None:
         """Insere município mantendo a propriedade BST."""
         novo = Node(vertice)
@@ -153,7 +153,7 @@ class BinarySearchTree:
     # remover por id_municipio
     # ------------------------------------------------------------------
     def remover(self, id_municipio: int) -> bool:
-        """Remove nó pelo id do município. Retorna True se encontrado."""
+        """Remove o nó pelo id do município. Retorna True se encontrado."""
         self.raiz, removido = self._remover_rec(self.raiz, id_municipio)
         if removido:
             self._tamanho -= 1

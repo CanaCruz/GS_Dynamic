@@ -44,7 +44,7 @@ class Dijkstra:
     Implementação de Dijkstra com heapq.
 
     Após executar caminho_minimo(origem, destino) ou todos_caminhos(origem),
-    os atributos dist e prev ficam disponíveis para análise.
+    os atributos dist e prev ficam disponíveis para a análise.
     """
 
     def __init__(self, grafo: Grafo):
